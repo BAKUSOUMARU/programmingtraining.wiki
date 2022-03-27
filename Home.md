@@ -7,8 +7,7 @@ C#と言うプログラミング言語を使っていきます
 ## 概要
 このプログラミング解説はvisualstudioを使っています
 ## 目次
-*  [変数](https://github.com/BAKUSOUMARU/C--training/wiki/C%23%E5%9F%BA%E6%9C%AC)-(int.String)
-
+* [VisualStudioのダウンロード方法](https://github.com/BAKUSOUMARU/C-training/wiki/VisualStudio%E3%81%AE%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E6%96%B9%E6%B3%95)
 
 
 
