@@ -5,7 +5,7 @@
 # C#
 C#と言うプログラミング言語を使っていきます
 ## 目次
-*  [C#の基本](https://github.com/BAKUSOUMARU/C--training/wiki/C%23%E5%9F%BA%E6%9C%AC)-
+*  [変数](https://github.com/BAKUSOUMARU/C--training/wiki/C%23%E5%9F%BA%E6%9C%AC)-(int.String)
 
 
 
