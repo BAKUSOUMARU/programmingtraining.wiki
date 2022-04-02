@@ -10,6 +10,7 @@ C#と言うプログラミング言語を使っていきます
 ## 目次
 * [VisualStudioのダウンロード方法](https://github.com/BAKUSOUMARU/C-training/wiki/VisualStudio%E3%81%AE%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E6%96%B9%E6%B3%95)
 * [変数](https://github.com/BAKUSOUMARU/C-training/wiki/%E5%A4%89%E6%95%B0)-(int.string)
+* [計算式](https://github.com/BAKUSOUMARU/programmingtraining/wiki/%E8%A8%88%E7%AE%97%E5%BC%8F)
 ## お問い合わせ
 * [主のTwitter](https://twitter.com/BAKUSOUMARU3L)DM飛ばしてください
 
